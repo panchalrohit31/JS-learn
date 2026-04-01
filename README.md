@@ -1,1 +1,1 @@
-# JS-leran
+# JS-learn
